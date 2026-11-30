@@ -70,7 +70,7 @@ services:
     networks: [urban-net]
 
   garage:
-    image: dxflrs/garage:v2.5.0
+    image: dxflrs/garage:v2.6.0
     container_name: urban-garage
     restart: unless-stopped
     # DEV: --single-node --default-bucket criam layout, chave e bucket sozinhos.
@@ -179,7 +179,7 @@ services:
     networks: [urban-net]
 
   loki:
-    image: grafana/loki:3.7.9
+    image: grafana/loki:3.7.10
     container_name: urban-loki
     profiles: [observability]
     restart: unless-stopped
@@ -191,7 +191,7 @@ services:
     networks: [urban-net]
 
   grafana:
-    image: grafana/grafana:13.3.0
+    image: grafana/grafana:13.3.2
     container_name: urban-grafana
     profiles: [observability]
     restart: unless-stopped
